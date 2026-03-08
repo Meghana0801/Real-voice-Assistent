@@ -1,0 +1,21 @@
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:100px;
+}
+
+.container{
+width:400px;
+margin:auto;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+background:#22c55e;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
